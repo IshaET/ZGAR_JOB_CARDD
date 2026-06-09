@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for GARMENT JOB CARD'
+define service ZSD_GAR_JOB_CARD {
+  expose ZC_GAR_JOB_CARD;
+}

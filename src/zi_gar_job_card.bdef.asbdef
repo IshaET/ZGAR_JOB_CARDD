@@ -1,0 +1,22 @@
+managed implementation in class zbp_i_gar_job_card unique;
+strict ( 2 );
+
+define behavior for ZI_GAR_JOB_CARD alias ZI_GAR_JOB_CARD_DOC
+with unmanaged save
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+ action ( features : instance ) ZPRINT  result [1] $self;
+  update;
+
+  field ( readonly ) Salesorder, Salesorderitem;
+
+  mapping for zdb_gar_job_card
+  {
+       Salesorder = salesorder;
+       Salesorderitem = salesorderitem;
+       Materialbomvarient = materialbomvarient;
+       base64 = base64;
+  }
+}

@@ -1,0 +1,5 @@
+CLASS zbp_i_gar_job_card DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zi_gar_job_card.
+ENDCLASS.
+
+CLASS zbp_i_gar_job_card IMPLEMENTATION.
+ENDCLASS.
